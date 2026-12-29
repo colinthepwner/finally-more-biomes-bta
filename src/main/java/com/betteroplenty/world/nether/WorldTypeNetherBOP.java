@@ -60,9 +60,10 @@ public class WorldTypeNetherBOP extends WorldTypeNether {
 			new SurfaceGeneratorNether(world),
 			new LargeFeature[]{
 				new CavesLargeFeature(64, 256),
-				new net.minecraft.core.world.generate.BiomeGatedLargeFeature(new LavaFloeLargeFeature(), b -> !BOPNetherClimate.isBOPNether(b)),
-				new net.minecraft.core.world.generate.BiomeGatedLargeFeature(new RubyglassFloeLargeFeature(), b -> !BOPNetherClimate.isBOPNether(b)),
-				new net.minecraft.core.world.generate.BiomeGatedLargeFeature(new ShelfLargeFeature(), b -> !BOPNetherClimate.isBOPNether(b))
+
+				new LavaFloeLargeFeature(),
+				new RubyglassFloeLargeFeature(),
+				new ShelfLargeFeature()
 			}
 		) {};
 	}
